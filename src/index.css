@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-turquoise: #01BBAD;
+  --color-purple-brand: #553E8E;
+  --color-purple-dark: #3F2D6F;
+  --color-pink-brand: #F39AD8;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #01BBAD;
+    color: #3F2D6F;
+  }
+  
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+    color: #553E8E;
+  }
+}
+
+/* Custom Brand Palette Utilities */
+.bg-turquoise {
+  background-color: #01BBAD;
+}
+
+.bg-turquoise-light {
+  background-color: #E6F8F7;
+}
+
+.text-turquoise {
+  color: #01BBAD;
+}
+
+.border-turquoise {
+  border-color: #01BBAD;
+}
+
+.text-purple-brand {
+  color: #553E8E;
+}
+
+.bg-purple-brand {
+  background-color: #553E8E;
+}
+
+.border-purple-brand {
+  border-color: #553E8E;
+}
+
+.text-purple-dark {
+  color: #3F2D6F;
+}
+
+.bg-purple-dark {
+  background-color: #3F2D6F;
+}
+
+.hover\:bg-purple-dark:hover {
+  background-color: #3F2D6F;
+}
+
+.text-pink-brand {
+  color: #F39AD8;
+}
+
+.bg-pink-brand {
+  background-color: #F39AD8;
+}
+
+.bg-pink-light {
+  background-color: #FDF0F9;
+}
+
+.border-pink-brand {
+  border-color: #F39AD8;
+}
+
+/* Glass panel styled for new palette */
+.glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.btn-brand-primary {
+  background-color: #553E8E;
+  color: #FFFFFF;
+  transition: all 0.2s ease;
+}
+
+.btn-brand-primary:hover {
+  background-color: #3F2D6F;
+}
+
+.btn-whatsapp {
+  background-color: #553E8E;
+  color: #FFFFFF;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #3F2D6F;
+  transform: translateY(-2px);
+}
+
+

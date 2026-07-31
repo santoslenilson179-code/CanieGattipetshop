@@ -1,0 +1,6 @@
+{
+  "name": "Pet Shop Cani & Gatti",
+  "description": "Landing page oficial do Pet Shop Cani & Gatti em Balneário Camboriú - SC. Agendamento de banho e tosa pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
