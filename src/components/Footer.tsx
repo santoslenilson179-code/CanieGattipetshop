@@ -1,6 +1,7 @@
 import React from 'react';
 import { Heart, MapPin, Phone, Clock, MessageCircle, Facebook, Instagram, ArrowUp } from 'lucide-react';
 import { COMPANY_INFO } from '../data/contentData';
+import { Logo } from './Logo';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -20,12 +21,11 @@ export const Footer: React.FC = () => {
           {/* Col 1: Brand Info */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <img
-                src="./assets/images/logo-cani-gatti.png"
-                alt="Pet Shop Cani & Gatti"
-                className="logo h-12 w-auto object-contain rounded-xl shadow-xs"
-                referrerPolicy="no-referrer"
-              />
+              <Logo className="h-12 w-12 rounded-xl shadow-xs" />
+              <div className="flex flex-col">
+                <span className="font-bold text-base text-white">Pet Shop Cani & Gatti</span>
+                <span className="text-xs text-slate-400">Balneário Camboriú / SC</span>
+              </div>
             </div>
 
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">

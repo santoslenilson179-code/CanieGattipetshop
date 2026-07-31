@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Phone, MapPin, Clock, MessageCircle, Menu, X, Heart, Star } from 'lucide-react';
 import { COMPANY_INFO } from '../data/contentData';
+import { Logo } from './Logo';
 
 export const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -63,12 +64,7 @@ export const Header: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex items-center gap-2.5 group">
-            <img
-              src="./assets/images/logo-cani-gatti.png"
-              alt="Pet Shop Cani & Gatti"
-              className="logo h-12 w-auto object-contain rounded-xl shadow-xs border border-purple-100/30 transition-transform group-hover:scale-102"
-              referrerPolicy="no-referrer"
-            />
+            <Logo className="h-12 w-12 rounded-xl shadow-xs border border-purple-100/30 transition-transform group-hover:scale-105" />
             <div className="flex flex-col">
               <span className="font-extrabold text-lg sm:text-xl tracking-tight text-[#553E8E] leading-tight">
                 Cani & Gatti
